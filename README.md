@@ -1,5 +1,7 @@
 # Continuous Reactor Telemetry & SPC Dashboard
 
+📥 **[Download Dashboard File (.pbix)](sha256:f0b7c6c5ccf4bac60b558570c56b9d6e80d869b3d3c611cbc0c921559732a1d4)**
+
 ## Overview
 A 3-page Power BI dashboard designed to monitor chemical reactor telemetry, benchmark yield against operating targets, and analyze equipment failures.
 
