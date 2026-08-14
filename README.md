@@ -3,6 +3,14 @@
 ## Overview
 A 3-page Power BI dashboard designed to monitor chemical reactor telemetry, benchmark yield against operating targets, and analyze equipment failures.
 
+## Dataset & PostgreSQL Setup
+
+* **Data Source:** [Download Raw CSV Dataset Here](https://www.kaggle.com/datasets/rohit8527kmr7518/chemical-process-monitoring-time-series-dataset)
+* **PostgreSQL Workflow:**
+  * Created the main table with `TIMESTAMP`, `DOUBLE PRECISION`, and `INT` data types.
+  * Loaded the raw CSV records into PostgreSQL.
+  * Created a single view to format and pull the columns directly into Power BI.
+
 ## Dashboard Views
 * **Part 01 (Executive Summary):** Fleet-wide KPI scorecards (Yield, Faults, Temp) and monthly performance vs. the 85% target.
 * **Part 02 (Process Variance):** 3σ temperature control chart, coolant flow vs. temp scatter plot, and fault distribution breakdown.
